@@ -1,16 +1,26 @@
-## Hi there 👋
+👋 Merhaba, Ben Berat Aygül!
+🎓 Bartın Üniversitesi'nde Yapay Zekâ Operatörlüğü bölümünde eğitim alıyorum.
 
-<!--
-**berataygl7/berataygl7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Yapay zekâ teknolojilerine, yazılım geliştirmeye ve yeni nesil teknolojik araçlara ilgi duyuyorum. Kendimi sürekli geliştirerek bu alanda yeni bilgiler edinmeyi ve projeler üretmeyi hedefliyorum.
 
-Here are some ideas to get you started:
+🚀 İlgi Alanlarım
+🤖 Yapay zekâ teknolojileri
+💻 Yazılım geliştirme
+🐍 Python programlama
+🧠 Yapay zekâ destekli uygulamalar
+⚡ Yeni nesil teknolojiler ve otomasyon
+🛠️ Kullanacağım Teknolojiler ve Araçlar
+Python – Programlama ve otomasyon
+Cursor – Yapay zekâ destekli kod geliştirme
+Claude – Yapay zekâ ile analiz ve içerik üretimi
+ChatGPT – Araştırma, öğrenme ve proje geliştirme
+Git & GitHub – Kod yönetimi ve proje paylaşımı
+🎯 Hedeflerim
+Yapay zekâ alanında kendimi geliştirmek.
+Python programlama dilinde uzmanlaşmak.
+Yapay zekâ destekli projeler geliştirmek.
+Yeni teknolojileri öğrenerek gerçek dünya problemlerine çözümler üretmek.
+🌱 Öğrenmeye ve Gelişmeye Devam Ediyorum!
+Benimle birlikte bu teknoloji yolculuğunu takip edebilirsiniz.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+"Öğren, üret, geliştir ve geleceği şekillendir!" 🚀
